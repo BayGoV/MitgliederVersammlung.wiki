@@ -2,21 +2,25 @@
 
 Der Verein, der seinen Sitz in München hat, führt den Namen: „Bayerischer Go-Verein e.V.“.  
 Der Verein verfolgt ausschließlich und unmittelbar gemeinnützige Zwecke. Zweck des Vereins ist die Förderung des Sports bezüglich des Go-Spiels und insoweit die Pflege des Go-Spiels. Der Verein erstrebt deshalb auch den Zusammenschluß aller Go-Spieler und am Go interessierter Personen in Bayern.
- Der Satzungszweck wird verwirklicht insbesondere auch durch die Förderung der kulturellen Beziehungen, der internationalen Gesinnung und des Völkerverständigungsgedanken auf dem Gebiete des Go-Sports durch Vorträge, Treffen und Gedankenaustausch der Mitglieder untereinander. Der Verein unterhält deshalb die Verbindung zu anderen Go-Spielern und deren Organisationen in Deutschland, Europa und Übersee. Politische, rassische und religiöse Bestrebungen sind ausgeschlossen. Der Verein ist nicht gewinnstrebend, also selbstlos tätig; er verfolgt nicht in erster Linie eigenwirtschaftliche Zwecke. Dementsprechend dürfen Mittel des Vereins nur für die satzungsmäßigen Zwecke verwendet werden und weder erhalten die Mitglieder Zuwendungen aus Vereinsmitteln noch dürfen Personen durch Ausgaben, die dem Zweck des Vereins fremd sind, oder durch unverhältnismäßig hohe Vergütungen begünstigt werden.  
-Mitglieder können werden: 
 
-Jeder deutsche Go-Spieler und jeder Deutsche, der am Go-Spiel interessiert ist und in Bayern wohnt. 
-Jeder Deutsche und jeder Ausländer, der am Go-Spiel interessiert ist und aus persönlichen Gründen dem Verband beitreten möchte, auch ohne in Bayern zu wohnen. 
-Jeder örtliche Verein, der seinen Sitz in Bayern hat. Die Mitglieder der örtlichen Vereine haben die  gleichen Rechte und Pflichten wie Einzelmitglieder.
+Der Satzungszweck wird verwirklicht insbesondere auch durch die Förderung der kulturellen Beziehungen, der internationalen Gesinnung und des Völkerverständigungsgedanken auf dem Gebiete des Go-Sports durch Vorträge, Treffen und Gedankenaustausch der Mitglieder untereinander. Der Verein unterhält deshalb die Verbindung zu anderen Go-Spielern und deren Organisationen in Deutschland, Europa und Übersee. Politische, rassische und religiöse Bestrebungen sind ausgeschlossen. Der Verein ist nicht gewinnstrebend, also selbstlos tätig; er verfolgt nicht in erster Linie eigenwirtschaftliche Zwecke. Dementsprechend dürfen Mittel des Vereins nur für die satzungsmäßigen Zwecke verwendet werden und weder erhalten die Mitglieder Zuwendungen aus Vereinsmitteln noch dürfen Personen durch Ausgaben, die dem Zweck des Vereins fremd sind, oder durch unverhältnismäßig hohe Vergütungen begünstigt werden.
+
+### Mitglieder können werden: 
+
+* Jeder deutsche Go-Spieler und jeder Deutsche, der am Go-Spiel interessiert ist und in Bayern wohnt. 
+* Jeder Deutsche und jeder Ausländer, der am Go-Spiel interessiert ist und aus persönlichen Gründen dem Verband beitreten möchte, auch ohne in Bayern zu wohnen. 
+* Jeder örtliche Verein, der seinen Sitz in Bayern hat. Die Mitglieder der örtlichen Vereine haben die  * gleichen Rechte und Pflichten wie Einzelmitglieder.
 
 Über die Aufnahme von Mitgliedern entscheidet der Vorstand. Der Vorstand kann die Aufnahme ohne Angabe von Gründen verweigern. Gegen die Verweigerung der Aufnahme kann der Antragsteller bei der Mitgliederversammlung Protest einlegen, die endgültig entscheidet. 
 Personen, die sich um die Förderung des Go-Spiels oder des Vereins besonders verdient gemacht haben, können auf Vorschlag des Vorstandes durch die Mitgliederversammlung zu Ehrenmitgliedern ernannt werden.
- Die Mitgliedschaft endet: 
 
-Durch Austritt, der nur zum Jahresende nach vorheriger schriftlicher Kündigung mit Monatsfrist gegenüber dem Vorstand erfolgen kann. 
-Mit rechtskräftigem Verlust der bürgerlichen Ehrenrechte. 
-Durch Ausschluss. Dieser erfolgt unter Angabe von Gründen durch die Mitgliederversammlung oder, wenn ein Mitglied seinen Beitrag trotz Mahnung länger als sechs Monate schuldet, wegen mangelnden Interesses, durch den Vorstand. Gegen den Ausschluß durch den Verein kann bei der Mitgliederversammlung Einspruch eingelegt werden. 
-Durch Tod.  
+### Die Mitgliedschaft endet: 
+
+* Durch Austritt, der nur zum Jahresende nach vorheriger schriftlicher Kündigung mit Monatsfrist gegenüber dem Vorstand erfolgen kann. 
+* Mit rechtskräftigem Verlust der bürgerlichen Ehrenrechte. 
+* Durch Ausschluss. Dieser erfolgt unter Angabe von Gründen durch die Mitgliederversammlung oder, wenn ein Mitglied seinen Beitrag trotz Mahnung länger als sechs Monate schuldet, wegen mangelnden Interesses, durch den Vorstand. Gegen den Ausschluß durch den Verein kann bei der Mitgliederversammlung Einspruch eingelegt werden. 
+* Durch Tod.
+
 Der Mitgliedsbeitrag wird jeweils für das folgende Geschäftsjahr durch die Mitgliederversammlung festgelegt und ist als Bringschuld für mindestens ein Jahr im Voraus zu entrichten.
  Durch Vorstandsbeschluß kann auf Antrag Einzelmitgliedern Beitragsnachlaß bis höchstens 50% aus wirtschaftlichen Gründen gewährt werden. Wiederholter Beitragsnachlaß ist zulässig.
  Auf ausdrücklichen Wunsch der Antragsteller sind ihre Namen gegenüber den übrigen Mitgliedern, ausgenommen den Kassenprüfern, durch den Vorstand und die Kassenprüfer vertraulich zu behandeln.
