@@ -22,14 +22,14 @@ Personen, die sich um die Förderung des GoSpiels oder des Vereins besonders ver
 * Durch Tod.
 
 Der Mitgliedsbeitrag wird jeweils für das folgende Geschäftsjahr durch die Mitgliederversammlung festgelegt und ist als Bringschuld für mindestens ein Jahr im Voraus zu entrichten.
-Durch Vorstandsbeschluß kann auf Antrag Einzelmitgliedern Beitragsnachlaß bis höchstens 50 aus wirtschaftlichen Gründen gewährt werden. Wiederholter Beitragsnachlaß ist zulässig.
+Durch Vorstandsbeschluß kann auf Antrag Einzelmitgliedern Beitragsnachlaß bis höchstens 50% aus wirtschaftlichen Gründen gewährt werden. Wiederholter Beitragsnachlaß ist zulässig.
 Auf ausdrücklichen Wunsch der Antragsteller sind ihre Namen gegenüber den übrigen Mitgliedern, ausgenommen den Kassenprüfern, durch den Vorstand und die Kassenprüfer vertraulich zu behandeln.
 
-Schüler, Studenten und sonst in Ausbildung befindliche Personen sowie Arbeitslose sind berechtigt, auch ohne Antrag nur 2/3 des Beitrages zu leisten. Ehegatten und eingetragene Lebenspartner brauchen bei Verzicht auf die Belieferung mit der Deutschen GoZeitung für die Mitgliedschaft nur 50 des Beitrags zu bezahlen. Ehrenmitglieder sind beitragsfrei. Geschäftsjahr ist das Kalenderjahr.
+Schüler, Studenten und sonst in Ausbildung befindliche Personen sowie Arbeitslose sind berechtigt, auch ohne Antrag nur 2/3 des Beitrages zu leisten. Ehegatten und eingetragene Lebenspartner brauchen bei Verzicht auf die Belieferung mit der Deutschen GoZeitung für die Mitgliedschaft nur 50% des Beitrags zu bezahlen. Ehrenmitglieder sind beitragsfrei. Geschäftsjahr ist das Kalenderjahr.
 
 ### Die Organe des Vereins sind:
 
-* Der Vorsitzende und sein Stellvertreter als Vorstand im Sinne des 26 BGB
+* Der Vorsitzende und sein Stellvertreter als Vorstand im Sinne des §26 BGB
 * Der Vorstand
 * Die Mitgliederversammlung
 
@@ -58,7 +58,7 @@ Anträge gemäß 8. sind dem Vorstand schriftlich mit Angabe von Gründen und Ta
 
 Alljährlich werden in der ordentlichen Mitgliederversammlung zwei Kassenprüfer und ein Stellvertreter gewählt, Letzterer für den Fall, daß einer der Gewählten innerhalb der Wahlperiode ausscheidet.Der Rechenschaftsbericht für jedes abgelaufene Geschäftsjahr ist durch den Schatzmeister mit allen Unterlagen und Belegen dem Vorstand bis Ende Januar des folgenden Jahres vorzulegen und durch diesen innerhalb 3 Wochen mit seinen Bemerkungen den Kassenprüfern zuzuleiten. Diese sollten ihren Prüfungsbericht mindestens 2 Wochen vor der ordentlichen Mitgliederversammlung zur Bekanntgabe auf der Mitgliederversammlung mit allen Unterlagen dem Vorstand zurückreichen.
 
-Die Bekanntmachungen des Vereins erfolgen durch die vom Verein verteilte GoZeitung oder durch einfachen Brief oder Karte an alle Mitglieder. Eine Bekanntmachung durch elektronische Schriftform z. B. Email ist zulässig, falls das Mitglied dem schriftlich zugestimmt hat.
+Die Bekanntmachungen des Vereins erfolgen durch die vom Verein verteilte GoZeitung oder durch einfachen Brief oder Karte an alle Mitglieder. Eine Bekanntmachung durch elektronische Schriftform (z. B. Email) ist zulässig, falls das Mitglied dem schriftlich zugestimmt hat.
 
 Zur Auflösung des Vereins bedarf es einer Mehrheit von zwei Dritteln der abgegebenen Stimmen. Bei Auflösung oder Aufhebung des Vereins oder bei Wegfall seines bisherigen Zweckes fällt das Vermögen des Vereins an das Bayerische Rote Kreuz, das es unmittelbar und ausschließlich für gemeinnützige Zwecke zu verwenden hat. Die Mitgliederversammlung, die über die Auflösung entscheidet, kann für den Fall, daß zu diesem Zeitpunkt andere gemeinnützige GoOrganisationen existieren, auch die Übertragung auf eine solche Organisation zu einem dann bestimmten gemeinnützigen Zweck beschließen. Jede andere Übertragung, insbesondere eine Verteilung des Restvermögens auf die Mitglieder, ist ausgeschlossen.
 
