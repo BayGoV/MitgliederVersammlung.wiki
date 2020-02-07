@@ -33,7 +33,7 @@ Schüler, Studenten und sonst in Ausbildung befindliche Personen sowie Arbeitslo
 * Der Vorstand
 * Die Mitgliederversammlung
 
-Die Mitgliederversammlung wählt den Vorsitzenden und die übrigen Vorstandsmitglieder auf die Dauer von drei Jahren. Rechte und Pflichten der Gewählten erlöschen mit dem Ende der Mitgliederversammlung, welche die Neuwahl vornimmt. Scheidet der Vorsitzende oder mehr als ein anderes Vorstandsmitglied innerhalb einer Wahlperiode aus dem Vorstand aus, so ist unverzüglich eine außerordentliche Mitgliederversammlung zu Zwecke der Ergänzungswahl einzuberufen.  Scheidet nur ein Vorstandsmitglied aus, das nicht der Vorsitzende ist, so wird durch Vorstandsbeschluß bestimmt, wer sein Amt zusätzlich übernimmt. Der Vorstand kann beschließen, eine Mitgliederversammlung für eine Ersatzwahl einzuberufen.
+Die Mitgliederversammlung wählt den Vorsitzenden und die übrigen Vorstandsmitglieder auf die Dauer von drei Jahren. Rechte und Pflichten der Gewählten erlöschen mit dem Ende der Mitgliederversammlung, welche die Neuwahl vornimmt. Scheidet der Vorsitzende oder mehr als ein anderes Vorstandsmitglied innerhalb einer Wahlperiode aus dem Vorstand aus, so ist unverzüglich eine außerordentliche Mitgliederversammlung zu Zwecke der Ergänzungswahl einzuberufen.  Scheidet nur ein Vorstandsmitglied aus, das nicht der Vorsitzende ist, so wird durch Vorstandsbeschluß bestimmt, wer sein Amt zusätzlich übernimmt. Der Vorstand kann beschließen, eine Mitgliederversammlung für eine Ersatzwahl einzuberufen.
 
 Der Vorstand vertritt den Verein nach außen. Sowohl der Vorsitzende als auch der stellvertretende Vorsitzende sind alleine vertretungsberechtigt.
 
