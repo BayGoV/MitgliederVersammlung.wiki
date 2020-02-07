@@ -9,9 +9,9 @@ Der Satzungszweck wird verwirklicht insbesondere auch durch die Förderung der k
 
 * Jeder deutsche Go-Spieler und jeder Deutsche, der am Go-Spiel interessiert ist und in Bayern wohnt. 
 * Jeder Deutsche und jeder Ausländer, der am Go-Spiel interessiert ist und aus persönlichen Gründen dem Verband beitreten möchte, auch ohne in Bayern zu wohnen. 
-* Jeder örtliche Verein, der seinen Sitz in Bayern hat. Die Mitglieder der örtlichen Vereine haben die  * gleichen Rechte und Pflichten wie Einzelmitglieder.
+* Jeder örtliche Verein, der seinen Sitz in Bayern hat. Die Mitglieder der örtlichen Vereine haben die gleichen Rechte und Pflichten wie Einzelmitglieder.
 
-Über die Aufnahme von Mitgliedern entscheidet der Vorstand. Der Vorstand kann die Aufnahme ohne Angabe von Gründen verweigern. Gegen die Verweigerung der Aufnahme kann der Antragsteller bei der Mitgliederversammlung Protest einlegen, die endgültig entscheidet. 
+Über die Aufnahme von Mitgliedern entscheidet der Vorstand. Der Vorstand kann die Aufnahme ohne Angabe von Gründen verweigern. Gegen die Verweigerung der Aufnahme kann der Antragsteller bei der Mitgliederversammlung Protest einlegen, die endgültig entscheidet.
 Personen, die sich um die Förderung des Go-Spiels oder des Vereins besonders verdient gemacht haben, können auf Vorschlag des Vorstandes durch die Mitgliederversammlung zu Ehrenmitgliedern ernannt werden.
 
 ### Die Mitgliedschaft endet: 
@@ -22,9 +22,9 @@ Personen, die sich um die Förderung des Go-Spiels oder des Vereins besonders ve
 * Durch Tod.
 
 Der Mitgliedsbeitrag wird jeweils für das folgende Geschäftsjahr durch die Mitgliederversammlung festgelegt und ist als Bringschuld für mindestens ein Jahr im Voraus zu entrichten.
- Durch Vorstandsbeschluß kann auf Antrag Einzelmitgliedern Beitragsnachlaß bis höchstens 50% aus wirtschaftlichen Gründen gewährt werden. Wiederholter Beitragsnachlaß ist zulässig.
- Auf ausdrücklichen Wunsch der Antragsteller sind ihre Namen gegenüber den übrigen Mitgliedern, ausgenommen den Kassenprüfern, durch den Vorstand und die Kassenprüfer vertraulich zu behandeln.
- Schüler, Studenten und sonst in Ausbildung befindliche Personen sowie Arbeitslose sind berechtigt, auch ohne Antrag nur 2/3 des Beitrages zu leisten. Ehegatten und eingetragene Lebenspartner brauchen bei Verzicht auf die Belieferung mit der Deutschen Go-Zeitung für die Mitgliedschaft nur 50% des Beitrags zu bezahlen. Ehrenmitglieder sind beitragsfrei.  Geschäftsjahr ist das Kalenderjahr.  
+Durch Vorstandsbeschluß kann auf Antrag Einzelmitgliedern Beitragsnachlaß bis höchstens 50% aus wirtschaftlichen Gründen gewährt werden. Wiederholter Beitragsnachlaß ist zulässig.
+Auf ausdrücklichen Wunsch der Antragsteller sind ihre Namen gegenüber den übrigen Mitgliedern, ausgenommen den Kassenprüfern, durch den Vorstand und die Kassenprüfer vertraulich zu behandeln.
+Schüler, Studenten und sonst in Ausbildung befindliche Personen sowie Arbeitslose sind berechtigt, auch ohne Antrag nur 2/3 des Beitrages zu leisten. Ehegatten und eingetragene Lebenspartner brauchen bei Verzicht auf die Belieferung mit der Deutschen Go-Zeitung für die Mitgliedschaft nur 50% des Beitrags zu bezahlen. Ehrenmitglieder sind beitragsfrei.  Geschäftsjahr ist das Kalenderjahr.  
 Die Organe des Vereins sind:
 
 Der Vorsitzende und sein Stellvertreter als Vorstand im Sinne des §26 BGB
